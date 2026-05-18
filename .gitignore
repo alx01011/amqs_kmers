@@ -22,3 +22,4 @@ report/
 test_slbf_cpp/
 benchmark_all_results/
 genomic_kmer
+.DS_STORE
