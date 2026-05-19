@@ -120,7 +120,7 @@ See [DATASETS.md](DATASETS.md) for download links to real reference genomes (E. 
 
 ## Reproducing the Report Experiments
 
-The `experiments/` directory contains six numbered, idempotent scripts that reproduce the results in [`report/report.tex`](report/report.tex). Run them in order, or use the master script:
+The `experiments/` directory contains six numbered, idempotent scripts that reproduce the results shown in the report. Run them in order, or use the master script:
 
 ```bash
 ./experiments/run_all.sh
